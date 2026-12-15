@@ -4,7 +4,7 @@ import java.util.ArrayDeque;
 import java.util.Arrays;
 import java.util.Deque;
 
-public class SmallestInWindow {
+public class MinInWindowWithSizeK {
 
 	public static int[] minInEveryWindow(int[] arr, int k) {
 		int n = arr.length;

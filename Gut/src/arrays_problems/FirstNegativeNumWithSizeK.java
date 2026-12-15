@@ -44,7 +44,7 @@ public class FirstNegativeNumWithSizeK {
 	}
 
 	public static void main(String[] args) {
-		int[] array = { 12, -1, -7, 8, -15, 30, 16, 28 };
+		int[] array = { 12, -1, 7, -8, 15, 2 };
 		int k = 3;
 		firstNegativeNum1(array, k);
 		System.out.println(Arrays.toString(firstNegativeNum2(array, k)));
